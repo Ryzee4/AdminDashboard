@@ -1,0 +1,8 @@
+﻿namespace backend.Core.Entities
+{
+    public class Log : BaseEntity<long>
+    {
+        public string Username { get; set; }
+        public string Description { get; set; }
+    }
+}

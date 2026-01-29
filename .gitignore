@@ -1,0 +1,158 @@
+# .gitignore for .NET Core backend + ReactJS frontend
+
+# Visual Studio / Rider / IDE
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build outputs
+/bin/
+/obj/
+/out/
+**/bin/
+**/obj/
+
+# NuGet
+*.nupkg
+packages/
+.nuget/packages/
+project.lock.json
+project.assets.json
+.nuget/nuget.config
+
+# Rider caches
+.idea/
+.idea_modules/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and diagnostics
+*.log
+*.tlog
+*.vspscc
+*.vssscc
+
+# Runtime files
+*.pid
+*.pid.lock
+
+# Publish output
+publish/
+publish_output/
+*.Publish.xml
+
+# User secrets (ASP.NET Core)
+secrets.json
+secrets.*.json
+
+# IIS / Azure
+appsettings.*.Local.json
+iisexpress/
+*.appx
+*.appxupload
+
+# Entity Framework / Migrations (compiled)
+*.efmodel.*
+Migrations/*.Designer.cs
+
+# Rider / ReSharper
+_ReSharper*/
+*.DotSettings.user
+
+# Coverage / Test results
+coverage/
+*.coverage
+*.coveragexml
+TestResults/
+coverage*.xml
+.vstest/
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+
+# Frontend: Node / npm / Yarn / pnpm
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-lock.yaml
+.pnpm-debug.log
+
+# Frontend: build artifacts
+/build/
+/dist/
+/.cache/
+.next/
+out/
+public/build/
+
+# Frontend: environment files (local)
+.env
+.env.local
+.env.*.local
+.env.development.local
+.env.test.local
+.env.production.local
+.local
+
+# Frontend: editor / tooling
+.idea/
+.vscode/
+*.sublime-workspace
+*.sublime-project
+
+# Frontend: macOS
+.DS_Store
+
+# Frontend: lockfiles (optionally ignore if you track them)
+# package-lock.json
+# yarn.lock
+
+# Docker
+docker-compose.override.yml
+**/docker-compose.override.yml
+**/Dockerfile.*
+*.dockerignore
+
+# Certificates / keys
+*.pfx
+*.key
+*.crt
+
+# SSH keys
+id_rsa
+id_rsa.pub
+
+# IDE-specific publish profiles
+Properties/PublishProfiles/
+
+# Generated Swagger docs
+swagger-ui/
+swagger/
+*.swagger.json
+
+# Misc generated files
+*.global.json
+*.vsix
+*.cache
+*.bak
+*.orig
+
+# Optional: ignore solution-level user files
+*.suo
+*.user
+*.userprefs
+
+# Keep the following if you want to track lockfiles for deterministic installs:
+# Uncomment to track
+# !package-lock.json
+# !yarn.lock
